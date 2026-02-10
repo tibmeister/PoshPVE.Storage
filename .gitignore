@@ -1,0 +1,6 @@
+TestResults/
+*.coveragexml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
