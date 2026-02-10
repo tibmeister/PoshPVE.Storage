@@ -1,0 +1,7 @@
+# AGENTS.md
+
+1. User request
+2. AGENTS.md
+3. REQUIREMENTS.md
+4. CONTRIBUTING.md
+5. README.md
